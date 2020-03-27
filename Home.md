@@ -4,6 +4,6 @@
 
 ## Data 
 
-* [Human Lung cells](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507). Infected with SARS-COV2 virus. 
+* [Human Lung cells](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE147507). From Infected patients with SARS-COV2 virus and also transformed cell lines. 
 
 
